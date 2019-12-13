@@ -25,4 +25,5 @@
 7. ERROR
 8. Comp: F(g(x))
 
+![1234](https://user-images.githubusercontent.com/57863182/70762535-82aea580-1d59-11ea-8682-ca392178acc2.jpeg)
 
