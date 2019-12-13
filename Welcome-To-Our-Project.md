@@ -10,7 +10,7 @@
 
           a_1, a_2 ... a_n are real numbers and b_1<b_2..<b_n are none negative integers (naturals)
 ## Example:2x^4+3x-10
-* Complex function :  represents a complex function of type y=g(f1(x), f2(x)), where both f1, f2 are functions (or complex 
+* [Complex Function](https://github.com/medhasm/Matala/wiki/Complex-Function) :  represents a complex function of type y=g(f1(x), f2(x)), where both f1, f2 are functions (or complex 
                       functions), 
                          y and x are real numbers and g is an operation
 ## Example: f(x)=(3x*(5x^3+10)/8x)
